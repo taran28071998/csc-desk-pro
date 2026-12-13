@@ -1,0 +1,30 @@
+# SECURITY — NEVER COMMIT PRIVATE KEYS, KEYGEN BINARIES, OR CLIENT LOGS
+desktop/vendor-tools/vendor_private.xml
+desktop/vendor-tools/CyberCafeKeygen.exe
+desktop/vendor-tools/issued_keys_log.csv
+*.lic
+*.key
+*.pfx
+*.p12
+
+# LOCAL DATABASES, BACKUPS & RUNTIME GUARD FILES
+*.mdb
+*.mdb.bak
+*.old
+dbpath.txt
+clock.guard
+license.dat
+
+# BUILD STAGING & LARGE BINARIES (Upload setup .exe via GitHub Releases)
+desktop/stage_payload/
+desktop/www_temp/
+desktop/*.zip
+desktop/dist/*.exe
+
+# OS / EDITOR NOISE
+.DS_Store
+Thumbs.db
+*.log
+.vs/
+bin/
+obj/

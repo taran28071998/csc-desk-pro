@@ -1,0 +1,21 @@
+{
+  "name": "CSC Desk Pro — Intellectual Technology",
+  "short_name": "CSC Desk Pro",
+  "description": "CSC Desk Pro by Intellectual Technology (intellectualtechnology.in) — Document Scanning, PDF Tools, Passport AI, ID Cards & Billing.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#153586",
+  "icons": [
+    {
+      "src": "./assets/csc-desk-pro-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/csc-desk-pro.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

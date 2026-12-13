@@ -1,0 +1,10 @@
+﻿CSC Desk Pro v1.2.0 — Official Release Notes
+© 2026 Intellectual Technology (intellectualtechnology.in). All Rights Reserved.
+Support & Licensing: M. 9803721979
+
+Highlights in v1.2.0:
+- Smart In-Place Upgrade Setup: Automatically detects existing installations, closes running instances safely, preserves MS Access DB (.mdb), invoices, rate cards, custom templates & license keys.
+- Single-Instance Wake & Recovery: Re-opening CSC Desk Pro brings up the running window smoothly; unhandled errors log cleanly to %LocalAppData%\CSCDeskPro\Logs\app.log.
+- Daily Counter Summary & Khata Tracking: Live Cash, UPI/Card, and Pending Due totals on Home & Billing, plus Cash Return Change calculator, 1-click WhatsApp bill share, and Excel CSV export.
+- Quick Command Launcher: Press Ctrl+K anywhere to search & launch any tool (Alt+H Home, Alt+B New Bill, Alt+S Settings).
+- Security & Piracy Protection: Embedded RAM-served web bundle (www.zip), XOR+SHA-256 verified RSA-2048 public key, locked licensed shop profile, and silent IT installer flags (/SILENT /NOLAUNCH /DIR=... /DBDIR=...).

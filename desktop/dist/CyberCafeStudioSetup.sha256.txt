@@ -1,0 +1,6 @@
+﻿CSC Desk Pro v1.2.0 — Release Checksums (SHA-256)
+Generated: 2026-12-13 22:15:53 +05:30
+Publisher: Intellectual Technology (intellectualtechnology.in)
+
+CyberCafeStudioSetup.exe : ED6A33EAF37631A16AD14DBD1E786B6711827A23B094CFA89FAE398E8FDC5BC0
+CyberCafeStudio.exe      : 1E226A2731AD3C1A9B9B55AB5FAD7A49F36BCE809D88BAA4395B322D4325EC60

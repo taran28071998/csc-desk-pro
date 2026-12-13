@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSC Desk Pro — Powered by Intellectual Technology</title>
+  <link rel="icon" type="image/png" href="./assets/csc-desk-pro-192.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles/main.css" />
+  <!-- Optional enhanced PDF/PDF-import support via CDN (built-in pure-JS PDF fallback works offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js" integrity="sha384-weMABwrltA6jWR8DDe9Jp5blk+tZQh7ugpCsF3JwSA53WZM9/14PjS5LAJNHNjAI" crossorigin="anonymous" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary Navigation">
+      <div class="brand" id="brandHome" role="button" tabindex="0" title="Go to Home">
+        <img src="./assets/csc-desk-pro-192.png" alt="CSC Desk Pro" class="brand-icon" />
+        <div class="brand-text">
+          <strong>CSC Desk Pro</strong>
+          <span>Intellectual Technology</span>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="navList"></nav>
+
+      <div class="sidebar-footer">
+        <div class="footer-controls">
+          <button id="btnTheme" class="icon-btn" type="button" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">
+            <span class="nav-ico" id="themeIco"></span>
+            <span id="themeLabel">Dark Mode</span>
+          </button>
+          <button id="btnFooterSettings" class="icon-btn" type="button" title="All Software Settings" aria-label="All Software Settings">
+            <span class="nav-ico" id="footerSettingsIco"></span>
+            <span class="footer-settings-lbl">Settings</span>
+          </button>
+        </div>
+        <div class="offline-pill" title="All files are processed locally in your browser">
+          <span class="nav-ico"><span class="dot-green"></span></span>
+          <span class="offline-pill-txt">100% Local Processing</span>
+        </div>
+        <button id="sidebarLicenseInfo" class="license-pill" type="button" title="View License Validity &amp; Software Settings">
+          <span class="nav-ico" id="sidebarLicenseIco"></span>
+          <span id="sidebarLicenseText">Valid till: Web Mode</span>
+        </button>
+        <div class="powered-by-box">
+          <strong>Intellectual Technology</strong>
+          <span>&copy; 2026 All Rights Reserved</span>
+          <span class="nowrap-line">intellectualtechnology.in</span>
+          <span class="nowrap-line">Contact: <b>M. 9803721979</b></span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="btnMenuToggle" class="mobile-menu-btn" type="button" aria-label="Toggle Menu">☰</button>
+          <div>
+            <h1 id="viewTitle">Home</h1>
+            <p id="viewSubtitle">All-in-one browser workspace for Cyber Cafe &amp; document tasks</p>
+          </div>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <button id="btnQuickCmdTrigger" class="btn btn-sm btn-quick-cmd" type="button" title="Search &amp; jump to any tool (Ctrl+K)" aria-label="Quick Tool Launcher">🔍 Tools <kbd>Ctrl+K</kbd></button>
+          <div class="topbar-actions" id="topbarActions"></div>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace"></main>
+    </div>
+  </div>
+
+  <!-- Hidden print container for direct browser printing -->
+  <div id="printRoot" class="print-root" aria-hidden="true"></div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
